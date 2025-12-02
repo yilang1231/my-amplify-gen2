@@ -20,9 +20,9 @@ import { Schema } from '../../amplify/data/resource';
 
 const client = generateClient<Schema>();
 
-const BUCKET_NAME = 'amplify-s3-ryz'; // need to change the resource information
+const BUCKET_NAME = 'amplify-s3-034362052666'; // need to change the resource information
 const REGION = 'us-west-2'; // need to change the resource information
-const CLOUDFRONT_DOMAIN = 'd28jhwy9xe688b.cloudfront.net'; // need to change the resource information
+const CLOUDFRONT_DOMAIN = 'degieex0g9umt.cloudfront.net'; // need to change the resource information
 const CLOUDFRONT_URL = `https://${CLOUDFRONT_DOMAIN}`;
 
 const toCloudFrontUrl = (url: string) => {

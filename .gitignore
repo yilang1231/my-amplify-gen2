@@ -20,3 +20,5 @@ amplify_outputs*
 amplifyconfiguration*
 amplify_outputs.json
 amplify/.DS_Store
+
+const HOME_PATH = "/";
